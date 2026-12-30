@@ -1,0 +1,62 @@
+export const runs = [
+    {
+        id: "r1",
+        courtId: "c1",
+        hostId: "p1",
+        gameType: "casual",
+        teamSize: 5,
+        date: "2027-01-10",
+        time: "15:00",
+        skillLevel: "Intermediate",
+        frequency: "one-time",
+        capacity: 10,
+        participantIds: ["p1", "p3"],
+        checkedInIds: [],
+        status: "scheduled"
+    },
+    {
+        id: "r2",
+        courtId: "c2",
+        hostId: "p2",
+        gameType: "casual",
+        teamSize: 5,
+        date: "2027-01-10",
+        time: "10:00",
+        skillLevel: "Intermediate",
+        frequency: "one-time",
+        capacity: 10,
+        participantIds: ["p1", "p3"],
+        checkedInIds: [],
+        status: "scheduled"
+    },
+    {
+        id: "r3",
+        courtId: "c2",
+        hostId: "p1",
+        gameType: "casual",
+        teamSize: 3,
+        date: "2027-01-10",
+        time: "20:00",
+        skillLevel: "Intermediate",
+        frequency: "weekly",
+        capacity: 6,
+        participantIds: ["p2", "p3"],
+        checkedInIds: [],
+        status: "scheduled"
+    },
+    {
+        id: "r4",
+        courtId: "c1",
+        hostId: "p2",
+        gameType: "money",
+        teamSize: 1,
+        date: "2027-01-13",
+        time: "09:00",
+        skillLevel: "Intermediate",
+        frequency: "one-time",
+        capacity: 8,
+        participantIds: ["p1", "p3"],
+        checkedInIds: [],
+        status: "scheduled"
+    }
+]
